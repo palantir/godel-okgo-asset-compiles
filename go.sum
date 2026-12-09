@@ -60,8 +60,8 @@ github.com/palantir/go-compiles v1.35.0 h1:m/6o1hI4+CrH6M1rU56bGAvAVPqNZf/fTyNFT
 github.com/palantir/go-compiles v1.35.0/go.mod h1:77eHukSAKofhnmZXhN3qOAZ+DX8+KHy17xldf5ARXAc=
 github.com/palantir/godel/v2 v2.208.0 h1:WYcyBOa+gXiTzM8b0UvEoE3ojvIWRncrXMzNpbP7b/o=
 github.com/palantir/godel/v2 v2.208.0/go.mod h1:wVuHEzNfraaNqwVZX3CtmJpddYTCHr417sNVtCo0vjo=
-github.com/palantir/okgo v1.77.0 h1:qWY09rvofvihP5pkBCfUGkMmMFoI/ubSgDPsqCEBCYM=
-github.com/palantir/okgo v1.77.0/go.mod h1:3sVBmb7o0mU0FOX0BNNq8zeDwvWgM0BTgLTFzl1OnTw=
+github.com/palantir/okgo v1.78.0 h1:CLwQRwt6SnpAMr+ttP+WDFDAQONAIEhXV3K2qHU6ylc=
+github.com/palantir/okgo v1.78.0/go.mod h1:34w9G1ZJ8Dobb7//rpoUfCfJMxDfoBS9JorBylPGXs0=
 github.com/palantir/pkg v1.3.0 h1:v3n/nDkdNQjwASw9CoC5ur1ghpHT44mOmQ+bavVR3pk=
 github.com/palantir/pkg v1.3.0/go.mod h1:qB+RCNzPSp4oF6fjtZNdN6ygAjwKCCblfWgg8N/9abA=
 github.com/palantir/pkg/cobracli v1.4.0 h1:pMSAaz3rzfkVuaGgOmrgqMkDefizoHdcXtzUroFf5u8=
